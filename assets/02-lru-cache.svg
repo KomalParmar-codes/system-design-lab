@@ -15,9 +15,9 @@
 
     <!-- Row labels -->
     <text x="40" y="128" font-size="15" fill="#ECE8E1">hash map</text>
-    <text x="40" y="146" font-size="13" fill="#8B919B">(no order)</text>
+    <text x="40" y="150" font-size="14" fill="#8B919B">(no order)</text>
     <text x="40" y="226" font-size="15" fill="#ECE8E1">linked list</text>
-    <text x="40" y="244" font-size="13" fill="#8B919B">(recency order)</text>
+    <text x="40" y="248" font-size="14" fill="#8B919B">(recency order)</text>
 
     <!-- Map cells, deliberately in no particular order: D A B E C -->
     <g fill="#12151A" stroke="#262B33" stroke-width="2">
@@ -66,8 +66,8 @@
       <line x1="636" y1="214" x2="666" y2="214"/><line x1="668" y1="232" x2="638" y2="232"/>
       <line x1="736" y1="214" x2="766" y2="214"/><line x1="768" y1="232" x2="738" y2="232"/>
     </g>
-    <text x="302" y="266" font-size="13" fill="#8B919B" text-anchor="middle">most recent</text>
-    <text x="702" y="266" font-size="13" fill="#FF5A4E" text-anchor="middle">evicted next</text>
+    <text x="302" y="266" font-size="14" fill="#8B919B" text-anchor="middle">most recent</text>
+    <text x="702" y="266" font-size="14" fill="#FF5A4E" text-anchor="middle">evicted next</text>
 
     <!-- get(C): unlink C and push it to the front -->
     <path d="M602,272 C602,318 302,318 302,280" fill="none" stroke="#FFB224" stroke-width="2.5" marker-end="url(#a)"/>
